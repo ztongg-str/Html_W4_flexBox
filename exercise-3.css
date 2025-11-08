@@ -1,0 +1,100 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    box-sizing: border-box;
+    height: 100vh;
+}
+
+.header{
+    background-color:#1e90ff;
+    height: 25px;
+    align-content: center;
+    border-radius: 0.5rem;
+    padding: 1rem;
+    color: white;
+    box-shadow:-2px 3px 1px #0077ea;
+}
+
+.content{
+    display: flex;
+    gap: 1rem;
+    margin: 1rem 0rem;
+    flex: 1;
+}
+
+.main{
+    background-color:#3cb371;
+    border-radius: 0.5rem;
+    color: white;
+    padding: 1rem;
+    box-shadow:-2px 3px 1px #2f8d59;
+    flex: 1; /*default flex-grow=1 and shrink =1;*/
+}
+
+.items{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.item{
+    background-color: #2f8d59;
+    align-content: center;
+    border-radius: 0.5rem;
+    color: white;
+    padding: 1rem;
+    /* width: calc((100% - [total gap space]) / [number of items]) */
+    width: calc((100% - 3rem)/4); 
+    box-sizing: border-box;
+    box-shadow:-2px 3px 1px #226741;
+    
+}
+
+.sidebar{
+    background-color: #ff6347;
+    border-radius: 0.5rem;
+    color: white;
+    padding: 1rem;
+    box-shadow:-2px 3px 1px #e02200;
+    
+}
+
+.footer{
+    background-color: #4169e1;
+    border-radius: 0.5rem;
+    height: 25px;
+    align-content: center;  
+    padding: 1rem;
+    color: white;
+    box-shadow:-2px 3px 1px #1d44b8;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* (*) The main section should grow until the footer. Even without any item */
+    /* it work because of container having::
+        - display:flex;
+        - flex-direction: column;
+
+    -In content: flex = 1 (this one affect with header and footer) 
+    -In main: flex = 1 (this one affect with sidebar)
+    */
